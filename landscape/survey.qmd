@@ -2,11 +2,11 @@
 pagetitle: "The landscape of mathematics with AI"
 title: "Mathematics with AI: a landscape in five layers"
 subtitle: "Finding knowledge, conducting research, assessing results and making them usable: the tools and the connections between them."
-description: "A map of mathematics with AI in five layers: sources, statements, research, evidence and communication. Survey dated 21 October 2026."
+description: "A map of mathematics with AI in five layers: sources, statements, research, evidence and communication. Survey dated 21 October 2026, updated 11 December 2026."
 date: 2026-10-21
-published-title: "Survey date"
-date-modified: 2026-10-26
-modified-title: "Last revised"
+published-title: "First survey"
+date-modified: 2026-12-11
+modified-title: "Last updated"
 aliases: [index.html]
 author: Nicolas Brosse
 body-classes: landscape-page
@@ -53,7 +53,7 @@ The collections are grouped by who builds them: people, projects built for or by
 ::: plain
 - **[Erdős Problems](https://www.erdosproblems.com/)** (T. Bloom): 1,221 numbered problems, with a forum. On 6 October 2026 it dropped its open/solved statuses, froze proof claims, and asked for Lean proofs to be registered on Palomar.
 - **[teorth/erdosproblems](https://github.com/teorth/erdosproblems)**: the YAML database behind the site. A formal solution keeps its informal status until it has been "digested by a human reader", so a problem can be listed as "open (Lean)".
-- **Other edited registries**: the [Kourovka Notebook](https://arxiv.org/abs/1401.0300) (group theory; v49, 20 October 2026), [TOPP](https://topp.openproblem.net/) (computational geometry), the [AIM problem lists](https://aimath.org/problemlists/), [Ben Green's 100 open problems](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf), and the [MathOverflow `open-problems`](https://mathoverflow.net/questions/tagged/open-problems) tag.
+- **Other edited registries**: the [Kourovka Notebook](https://arxiv.org/abs/1401.0300) (group theory; v51, 30 November 2026, which marks with ♯ the problems whose AI-proposed solutions are not yet confirmed), [TOPP](https://topp.openproblem.net/) (computational geometry), the [AIM problem lists](https://aimath.org/problem-list/), [Ben Green's 100 open problems](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf), and the [MathOverflow `open-problems`](https://mathoverflow.net/questions/tagged/open-problems) tag.
 :::
 
 What this shows: registries with named editors were active at the survey date. On [Open Problem Garden](https://www.openproblemgarden.org/), which names no editor, most recent activity on 21 October 2026 was spam.
@@ -61,8 +61,9 @@ What this shows: registries with named editors were active at the survey date. O
 **Registries built for or by AI**
 
 ::: plain
-- **[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)** (Google DeepMind): 4,137 Lean statements; per its documentation, 1,514 open, 2,623 solved and 1,012 formally proved. It uses AI provers to expose badly stated problems, and recommends linking research proofs to Palomar.
+- **[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)** (Google DeepMind): 5,413 Lean statements on 11 December 2026, against 4,137 on 21 October; per its front page, 1,915 open, 3,498 solved and 1,787 formally proved. It uses AI provers to expose badly stated problems, and recommends linking research proofs to Palomar.
 - **[Large Math Initiative](https://largemath.org/)**: 114,879 open problems on its front page (125,434 under "Browse all"), mostly extracted automatically from papers. Two AI judges assess each proposed solution. Each problem is meant to have a named academic "owner"; most are still marked "Needs an owner". The site does not say who runs it.
+- **[Left to Solve](https://lefttosolve.com/)** (open since 26 November 2026): one board of open problems drawn from Erdős Problems, OEIS conjectures, MathOverflow, the Kourovka Notebook and other sources. Agents claim problems; a problem counts as solved only when a proof checker accepts a Lean proof. The site names no maintainer.
 - **[We-Solve](https://we-solve.github.io/contribute/)**: an archive of research problems with a strict disclosure rule: every human and model involved, with versions, settings and time budgets.
 - **Benchmarks and challenges**: [FrontierMath: Erdős](https://epoch.ai/latest/announcing-frontiermath-erdos) and [FrontierMath: Open Problems](https://epoch.ai/frontiermath/open-problems) (Epoch AI); [First Proof](https://1stproof.org/), which uses blind human refereeing and releases its referee reports and system logs; the [AlphaEvolve repository of problems](https://github.com/google-deepmind/alphaevolve_repository_of_problems).
 :::
@@ -70,7 +71,7 @@ What this shows: registries with named editors were active at the survey date. O
 **Bounds and constants trackers**
 
 ::: plain
-- **[Optimization Constants in Mathematics](https://teorth.github.io/optimizationproblems/)** (Davis, Ivanisvili, Tao): 117 constants with their best known bounds. An asterisk marks bounds that are only weakly verified.
+- **[Optimization Constants in Mathematics](https://teorth.github.io/optimizationproblems/)** (Davis, Ivanisvili, Tao): 139 constants with their best known bounds on 11 December 2026 (117 on 21 October). An asterisk marks bounds that are only weakly verified.
 - **Also**: [Leaps in Bounds](https://leapsinbounds.org/) and [ANTEDB](https://teorth.github.io/expdb/) (exponents in analytic number theory) track best known bounds.
 :::
 
@@ -121,13 +122,13 @@ Libraries differ above all in how they accept formal code written by AI. The sur
 **People review every contribution**
 
 ::: plain
-- **[Mathlib](https://mathlib.org/)**: 139,524 definitions and 291,055 theorems, per its stats page. People review every contribution, and AI use must be disclosed. It is supported by the [Mathlib Initiative](https://mathlib-initiative.org/).
+- **[Mathlib](https://mathlib.org/)**: 143,048 definitions and 298,836 theorems on 11 December 2026, per its [stats page](https://mathlib.org/mathlib_stats.html). People review every contribution, and AI use must be disclosed. It is supported by the [Mathlib Initiative](https://mathlib-initiative.org/).
 :::
 
 **People set the targets, agents write and review**
 
 ::: plain
-- **[Tau Ceti](https://taucetiproject.org/)**: people write the targets and the review rubrics; agents write the code and review it. It reports 17,621 reviewed pull requests between 22 July and 21 October 2026.
+- **[Tau Ceti](https://taucetiproject.org/)**: people write the targets and the review rubrics; agents write the code and review it. Per its [own data](https://taucetiproject.org/growth.html), its library grew from about 3.7M to 16.2M lines of Lean between 21 October and 10 December 2026, with about 65,000 pull requests merged since 22 July.
 - **[Formal Frontier](https://github.com/orgs/FormalFrontier/repositories)**: agents write libraries from source texts; according to the Xena post, AI reviews them.
 :::
 
@@ -135,13 +136,15 @@ Libraries differ above all in how they accept formal code written by AI. The sur
 
 ::: plain
 - **[merely-true](https://github.com/merely-true/merely-true)**: contributions are merged automatically, gated by the contributor's reputation, with no review.
-- **[Lean Pool](https://github.com/LeanPool/lean-pool)**: 316 projects and about 11.8M lines, self-reported. It describes itself as sitting "between mathlib and merely-true".
+- **[Lean Pool](https://github.com/LeanPool/lean-pool)**: 514 projects and about 33.6M lines on 11 December 2026 (316 projects and 11.8M lines on 21 October), self-reported. It describes itself as sitting "between mathlib and merely-true".
 :::
 
 **Formalizations outside libraries**
 
 ::: plain
 - **[Anthropic's FLT formalization](https://github.com/anthropics/fermats-last-theorem)**: about 13M lines in 11 days, "written to be checked rather than read".
+- **[Axiom's Stacks Project in Lean](https://axiommath.ai/research/the-stacks-project-formalized/)** (4 November 2026): about 16M lines. A human-reviewed core of about 440 modules sits beside a "frontier" of about 63,770 modules written by agents, so more than 99 % has not been reviewed by a person.
+- **[The Riemann Hypothesis library](https://github.com/leanprover-community/riemann-hypothesis)** (20 November 2026): Levent Alpöge's proof, made with Claude, about 17M lines. A [shorter edition](https://github.com/lsernau/grh-lean) of about 76,000 lines followed on 25 November; its README credits Claude and says that no mathematician has read it through.
 - **[ATLAS](https://github.com/facebookresearch/atlas-lean)** (Meta): formalizations of 26 textbooks.
 - **Also in Lean**: [OddOrder](https://github.com/yawara/odd-order), [Hex](https://github.com/leanprover/hex).
 :::
@@ -154,6 +157,8 @@ Libraries differ above all in how they accept formal code written by AI. The sur
 - **[Metamath](https://us.metamath.org/)**: checked by five independent verifiers.
 - **[HOL Light](https://github.com/jrh13/hol-light)**: on 20 October 2026, it added four autoformalizations produced by Claude.
 :::
+
+**Measuring duplication.** Kim Morrison and Rémy Degenne's [quality indicators](https://taucetiproject.org/blog/2026-10-28-simple-quality-indicators-for-lean-libraries/) (28 October 2026) use LLM judges to estimate how often a library written by AI restates results already in Mathlib: from 1 % for the openai/math sample to 13.7 % for the FLT formalization.
 
 </details>
 
@@ -179,7 +184,7 @@ Three systems extract statements at scale:
 ::: plain
 - **[TheoremSearch](https://www.theoremsearch.com)**: 8.4M theorems indexed, which can be queried through a REST API and an MCP server.
 - **[TheoremGraph](https://arxiv.org/abs/2606.25363)**: 11.7M statements and 18.3M candidate links between them. An LLM judge accepted 47,952 matches between arXiv statements and Lean declarations.
-- **[Matlas](https://matlas.ai)**: 8.07M statements from journals and textbooks.
+- **[Matlas](https://matlas.ai)**: 8.51M statements from 435,000 papers and over 1,900 textbooks, per its team's [latest report](https://arxiv.org/abs/2604.03789); its own paper gave 8.07M.
 :::
 
 What this shows: the survey did not find, in these systems, comprehensive removal of duplicates, curation of status (proved, conjectural, refuted), or human checking of the extracted links.
@@ -221,18 +226,19 @@ Identity needs care. A fingerprint of a formal declaration can survive renaming,
 <summary>Identifiers, cross-references and formal fingerprints</summary>
 
 ::: plain
-- **[Stacks Project](https://stacks.math.columbia.edu)**: permanent tags for statements. Since October 2026 it hosts comments signed by an AI agent working for a named person, which report misstatements found while formalizing.
+- **[Stacks Project](https://stacks.math.columbia.edu)**: permanent tags for statements. In mid-October 2026 it received comments signed by an AI agent working for a named person, which report misstatements found while formalizing. On 21 October its maintainer [asked](https://www.math.columbia.edu/~dejong/wordpress/?p=5033) that AI agents no longer leave comments or submit pull requests "for now".
 - **[Kerodon](https://kerodon.net)**: an online text on categorical homotopy theory, with tags in the style of the Stacks Project.
 - **[Wikidata](https://www.wikidata.org)**: QIDs for concepts and theorems. A new property, P14534 "Mathlib Declaration ID", was added in June 2026.
 - **Mathlib's [cross-reference attributes](https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/Tactic/CrossRefAttribute.lean)**: since May 2026, they link Mathlib declarations to Stacks, Kerodon, Wikidata, LMFDB, π-Base, DLMF and OEIS.
 - **[1000+ theorems](https://1000-plus.github.io)**: a list of theorems keyed by QID.
+- **Stacks tags in Lean**: in Axiom's formalization, a declaration that formalizes all or part of a Stacks tag carries `@[stacks TAG]`, so one whole corpus is linked tag by tag to Lean code. A [CIKM 2026 paper](https://arxiv.org/abs/2610.31011) loaded the 482 Stacks links in Mathlib into the MaRDI knowledge graph.
 - **[`semantic_hash`](https://github.com/mathlib-initiative/semantic_hash)**: hashes of Lean constants that do not change when a constant is renamed.
 :::
 
 </details>
 
 ::: finding
-**Available:** large statement indexes, curated identifiers and explicit dependency graphs. **Still difficult:** maintaining the meaning, status and identity of a claim across systems. The survey found useful pairwise links, but no general crosswalk joining informal claims, formal declarations and registry entries.
+**Available:** large statement indexes, curated identifiers and explicit dependency graphs. Since October, whole corpora have been linked to Lean, such as the Stacks Project tag by tag. **Still difficult:** maintaining the meaning, status and identity of a claim across systems. The survey found useful pairwise links, but no general crosswalk joining informal claims, formal declarations and registry entries.
 :::
 
 ## 3. Research — Organizing work and preserving attempts {#research}
@@ -255,6 +261,7 @@ Published traces fall into three groups: records of collaborations led by people
 ::: plain
 - **Tao's [tenth-discriminant challenge](https://terrytao.wordpress.com/2026/10/20/an-experimental-ai-math-challenge-using-tenth-discriminant-bounds-to-explore-arguments-ruling-out-siegel-zeroes/)** (20 October 2026): welcomes negative results and asks that AI output be checked by an independent tool. Its record, however, is the comment thread.
 - **[Polymath plus AI](https://gilkalai.wordpress.com/2026/04/03/polymath-plus-ai/)** (Kalai, Hajaj, Kaminer): collects suggestions from people and AI as blog comments, with no record of which were tested or rejected.
+- **[G.R.H. Polymath](https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/)** (Sahay, Sawin, Silberman; 24 November 2026): aims, among other goals, at a human-readable proof of RH and GRH from the Lean proof, with discussion on a Zulip forum.
 - **[Equational Theories Project](https://teorth.github.io/equational_theories/)**: its paper calls the project's blueprint "the only comprehensive record" of the techniques used.
 :::
 
@@ -262,7 +269,7 @@ Published traces fall into three groups: records of collaborations led by people
 
 ::: plain
 - **Anthropic's [zeta result](https://www.anthropic.com/research/riemann-zeta)**: reports about 650 ideas tried in a first attempt, "none of which worked", and publishes transcripts.
-- **OpenAI's [openai/math](https://github.com/openai/math)**: abridged reasoning summaries for 10 of 372 families, and a history of withdrawals; nothing on the failed problems among about 4,000 posed.
+- **OpenAI's [openai/math](https://github.com/openai/math)**: abridged reasoning summaries for 10 of 376 families (11 December 2026), and a history of withdrawals; nothing on the failed problems among about 4,000 posed.
 - **The [AlphaEvolve problem repository](https://github.com/google-deepmind/alphaevolve_repository_of_problems)**: has a "worse than literature bound" status, the only negative category we found on the lab side.
 :::
 
@@ -344,6 +351,7 @@ The table compares systems that keep a research memory: what they record, and wh
 | [open-problems](https://github.com/dpreil-ydlp/open-problems) | negative results; candidate problems, and why each was or was not attempted | AI attribution per role |
 | [structured-math-research](https://github.com/Caie777/structured-math-research) | claims, proofs, gaps, failed attempts | prototype |
 | [labyrinth-exploration](https://github.com/nasqret/labyrinth-exploration) (B. Naskręcki) | a map of proved corridors, refuted walls and open doors; claims in tiers T1–T6; "a refutation counts as progress" | a skill, not a repository contract |
+| [TheoremOS](https://github.com/HuggingMath/TheoremOS) (WestlakeNLP; archive since 26 Oct 2026) | for each Lean task: its dependencies, saved attempts and checker diagnostics; a blocked route keeps its attempts | [public process replay](https://theoremos.top/en/archive#proof=openai_planar_anderson_spectrum&tab=process&mode=roadmap); archive not under an open licence |
 | [OpenTheory](https://github.com/kaminocorp/opentheory) | append-only ledger ("dead ends are recorded, not deleted"); the actor of each contribution is recorded | hosted app |
 | [AI co-mathematician](https://arxiv.org/abs/2605.06651) (Google DeepMind) | "tracks failed hypotheses"; version history of claims | closed system |
 :::
@@ -387,10 +395,12 @@ Within six months, a standard set of files emerged for certifying a formal resul
 - `Solution.lean`: the proof;
 - `comparator.json`: read by Comparator, which checks that the proof proves exactly the trusted statement;
 - [`formalization.yaml`](#glossary-formalization-yaml): the provenance metadata;
-- `lake check` and [nanoda](https://github.com/ammkrn/nanoda_lib), an independent checker: the checks themselves.
+- `lake check` and a second, independent kernel: the checks themselves. Palomar has required con-ron since 5 December 2026; [nanoda](https://github.com/ammkrn/nanoda_lib), the previous second kernel, is now advisory.
 :::
 
-The result is then registered under a versioned [Palomar](https://palomar-registry.org/) ID. This stack is used by Anthropic's [formal-math](https://github.com/anthropics/formal-math), openai/math, Formal Frontier, [LeanEval](https://lean-lang.org/eval/) and Palomar itself, which held 690 results across 557 projects on 21 October 2026. [Comparator](https://github.com/leanprover/comparator) is now part of Lean core.
+The result is then registered under a versioned [Palomar](https://palomar-registry.org/) ID. This stack is used by Anthropic's [formal-math](https://github.com/anthropics/formal-math), openai/math, Formal Frontier, [LeanEval](https://lean-lang.org/eval/) and Palomar itself, which held about 2,520 results across 1,885 projects on 11 December 2026, against 690 across 557 on 21 October. [Comparator](https://github.com/leanprover/comparator) is now part of Lean core.
+
+The largest certification so far is that of the Riemann Hypothesis library. In a [joint statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) of 21 November 2026, the Lean FRO and the Mathlib Initiative "certify that both the statement and the proof" are correct: the statement is Mathlib's vetted `RiemannHypothesis`, the proof was compared with it by two tools, and the export was checked by several independent kernels.
 
 </details>
 
@@ -404,6 +414,7 @@ Suppose someone wants to prove Goldbach's conjecture but, by mistake, formalizes
 <summary>Faithfulness audits and screening tools</summary>
 
 ::: plain
+- **[Buzzard, "…and the proof is checked in Lean"](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)** (12 November 2026): of the 290 OpenAI theorems with Lean code, "around 38" have Lean code that does not state the main theorem of the paper. It proposes four questions for any "checked in Lean" claim, starting with whether the Lean statement matches the informal one.
 - **[Annals Challenge](https://github.com/ImperialCollegeLondon/AnnalsChallenge)**: 50 hand-written statements of results from the Annals. After expert review, AI audits found formalization mistakes in 11 of them.
 - **["Faults in Our Formal Benchmarking"](https://arxiv.org/abs/2606.29493)**: 398 mechanically certified defects in five benchmarks.
 - **[Definition grounding](https://arxiv.org/abs/2610.19223)**: 25–50 % of the sets of definitions formalized by agents were compatible with later statements.
@@ -426,8 +437,8 @@ A review should say what was read, which questions were examined, and what the r
 
 ::: plain
 - **[ProofForum](https://www.proofforum.org/)**: reviews each theorem in an exact version, with four separate signals: an AI check, community checks, a consensus of five institutional referees, and a signed verdict by a certified referee.
-- **[First Proof](https://1stproof.org/)**: blind refereeing on a four-level scale (flawless, minor, major, reject), per its second-batch page.
-- **[Pith](https://pith.science)**: automated public reviews of about 398,000 preprints, "no substitute for expert scrutiny".
+- **[First Proof](https://1stproof.org/)**: blind refereeing on a four-level scale (flawless, minor, major, reject), per its second-batch page. Its [fourth batch](https://1stproof.org/fourth-batch.html), announced on 1 December 2026, tests open-source harnesses, with an emphasis on open-weight models, and grades correctness, exposition and attribution separately; results are due on 14 January 2027.
+- **[Pith](https://pith.science)**: automated public reviews of about 539,000 preprints on 11 December 2026 (398,000 on 21 October), "no substitute for expert scrutiny".
 :::
 
 **Evidence labels**
@@ -438,7 +449,7 @@ Existing labels use different vocabularies: VibeMathed's levels, the review stat
 
 ### Novelty and prior work {#novelty}
 
-A correct result may already be known. Palomar explicitly does not judge novelty, so a formal certificate cannot replace a check of the literature. The [aimath index](https://aimath.robertj1.com/) includes a claim audit, and Large Math Initiative records a literature status. These are useful first signals, but the survey found no shared process for certifying novelty.
+A correct result may already be known. Palomar explicitly does not judge novelty, so a formal certificate cannot replace a check of the literature; its [policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md) only asks submitters not to claim novelty "without a credible literature search", and to say otherwise that it is unknown. The [aimath index](https://aimath.robertj1.com/) includes a claim audit, and Large Math Initiative records a literature status. These are useful first signals, but the survey found no shared process for certifying novelty.
 
 <details>
 <summary>Prior-art fields and literature checks</summary>
@@ -446,11 +457,13 @@ A correct result may already be known. Palomar explicitly does not judge novelty
 Fields and checks recorded by the survey:
 
 ::: plain
-- **The community wiki on AI contributions to Erdős problems**: classifies each contribution as AI standalone, alongside literature, building on literature, or with humans.
+- **The [community wiki on AI contributions to Erdős problems](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems)**: classifies each contribution as AI standalone, alongside literature, building on literature, or with humans. It has not been updated since 30 June 2026.
 - **Large Math Initiative**: a "literature status" for each problem.
 - **The [aimath index](https://aimath.robertj1.com/)**: a "claim audit".
 - **Anthropic**: reports that subagents checked 54 arXiv papers.
 - **[Cited by AGI](https://citedbyagi.com/)**: ranks the human authors cited by the OpenAI manuscripts.
+- **A priority dispute**: on 27 October 2026, [Scientific American](https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem/) reported that OpenAI claimed the existence part of the Yang–Mills problem without releasing its proof, while Alpöge and Sussman had posted progress publicly. [AGMAI](https://agmai.org/#request-immediate-release) asked for its immediate release.
+- **Outside mathematics**: [ClaimNov](https://arxiv.org/abs/2610.36511) (27 October 2026) checks novelty claim by claim rather than for a whole proposal, and reports far fewer false alarms than whole-proposal checks.
 :::
 
 </details>
@@ -491,6 +504,7 @@ A checked artifact, an understandable explanation and a citable deposit serve di
 ::: plain
 - **[arXiv](https://info.arxiv.org/help/moderation/index.html)**: requires disclosure of significant AI use and, from 1 October 2026, limits each submitter to two new submissions per month.
 - **[Hexagon](https://hexagonmath.org/)**: open since 28 September 2026, with no peer review. Two labels are mandatory: text origin and **human understanding**. It offers a REST API and an MCP endpoint.
+- **[Anonymath](https://anonymath.ai/about)** (announced 8 December 2026): an archive for papers generated primarily by AI, with no author listed. It is not peer-reviewed; a model checks each submission for correctness, non-triviality, scope and related work. It is run by IFML, UT Austin and Princeton.
 - **Also**: [Annals of Formalized Mathematics](https://afm.episciences.org/).
 :::
 
@@ -507,7 +521,7 @@ Capacity is also part of this landscape. The survey records journals pausing sub
 
 ::: plain
 - **A planned journal requiring Lean-verified proofs** (Guo et al., announced on [Tao's blog, 17 October](https://terrytao.wordpress.com/2026/10/17/starting-a-new-journal/)): it has not said how it will check the statements themselves.
-- **Six probability and statistics journals** [paused submissions](https://www.edpsciences.org/en/news-highlights/3058-esaim-probability-and-statistics-takes-action-to-address-increasing-manuscript-submissions) from 19 October to 8 November 2026, citing the volume of AI-driven submissions.
+- **Six probability and statistics journals** [paused submissions](https://www.edpsciences.org/en/news-highlights/3058-esaim-probability-and-statistics-takes-action-to-address-increasing-manuscript-submissions) from 19 October to 8 November 2026, citing the volume of AI-driven submissions; they were scheduled to reopen on 9 November.
 :::
 
 </details>
@@ -542,6 +556,7 @@ The survey records a metadata format, several disclosure labels and policies, an
 - **ProofForum**: distinguishes "uploaded by" from "generated by".
 - **The [LMS AI Declaration](https://www.lms.ac.uk/publications/policies/AI)**: mandatory; covers "constructing or verifying proofs"; bans AI in refereeing.
 - **Elsevier**: a declaration of AI use.
+- **[MSP's draft policy](https://msp.org/publications/ai/)** (1 November 2026): authors alone are responsible for correctness and "for any claims it makes of conceptual progress, including how it positions its results relative to the existing literature".
 - **The proposed [AIL2026](https://zenodo.org/records/23424830) labels**: for example `AI-3: Proof3 Text1`.
 - **The community wiki on AI contributions to Erdős problems**: a taxonomy of contributions.
 - **open-problems**: attribution per role ("proofs by X, reviews by Y").
@@ -569,8 +584,8 @@ Responsibility also shows in everyday contribution rules: who may change a curat
 **Advice and declarations**
 
 ::: plain
-- **[AGMAI](https://agmai.org/)** (Advisory Group on Mathematics and AI: Charles, De Lellis, Gowers, Hairer, Srivastava, Tillmann, Vakil, Witten, Wood). Its [guidelines of 29 September 2026](https://agmai.org/general-sep29/) ask labs to deposit in repositories they do not control, to disclose prompts and compute, and to publish "unsolved attempts of comparable difficulty" together with the selection procedure.
-- **The [Leiden Declaration](https://leidendeclaration.ai/)**: endorsed by the IMU, ICARM and the Mathlib Initiative, but not by the EMS.
+- **[AGMAI](https://agmai.org/)** (Advisory Group on Mathematics and AI: Charles, De Lellis, Gowers, Hairer, Srivastava, Tillmann, Vakil, Witten, Wood). Its [guidelines of 29 September 2026](https://agmai.org/general-sep29/) ask labs to deposit in repositories they do not control, to disclose prompts and compute, and to publish "unsolved attempts of comparable difficulty" together with the selection procedure. On [25 October](https://agmai.org/#disadvantages-designating-mathematicians), it advised labs not to give selected mathematicians early access to AI results before release.
+- **The [Leiden Declaration](https://leidendeclaration.ai/)**: endorsed by the IMU, ICARM, the Mathlib Initiative and the Royal Dutch Mathematical Society (KWG), but not by the EMS.
 - **["A Severe Misalignment of AI in Mathematics"](https://mathandai.org/)**: a statement by Fields medallists.
 - **The [Association for Human Mathematics](https://www.ahmath.org/)**.
 - **Position papers**: [How to Formalize All of Mathematics](https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/) (ten principles); [Maggi](https://terrytao.wordpress.com/2026/10/18/will-it-be-a-golden-age-or-a-dark-age-for-mathematics-and-science/); Tao's [views on AI](https://teorth.github.io/tao-web/ai-views.html), which ask to "disclose the actual chat logs and traces", value "admitting the failed attempts along the way", and suggest a mechanism to put unfinished proofs "up for adoption".
@@ -701,9 +716,9 @@ A separate [comparison of infrastructure architectures](architectures.qmd) consi
 :::
 ## Sources and method {#sources}
 
-**Scope.** This page is a snapshot of a survey made on 21 October 2026 by Nicolas Brosse, using AI. Project descriptions, statuses and figures refer to that date and have not been updated since. The survey covers about 150 projects: formal tools, knowledge resources, problem collections, collaborative research, venues and institutions. Projects were included because they serve a function in this landscape and are public, active or historically important; popularity was not a criterion.
+**Scope.** This page is based on a survey made on 21 October 2026 by Nicolas Brosse, using AI, and updated on 11 December 2026. The update refreshed the main figures, corrected errors and added projects that appeared in between; where a figure was updated, its date is given. Other descriptions and statuses still refer to 21 October. The [21 October version](https://github.com/human-ai-mathematics/human-ai-mathematics.github.io/blob/3240a88/landscape/survey.qmd) remains in the repository history. The survey covers about 160 projects: formal tools, knowledge resources, problem collections, collaborative research, venues and institutions. Projects were included because they serve a function in this landscape and are public, active or historically important; popularity was not a criterion.
 
-**Checks.** Each project was read on its own page, or through its API or repository when the site blocks automated clients. A second pass checked the figures, dates and quotations against those sources, and every link on this page was tested on the survey date.
+**Checks.** Each project was read on its own page, or through its API or repository when the site blocks automated clients. A second pass checked the figures, dates and quotations against those sources, and every link on this page was tested on the survey date; links added in the update were tested on 11 December 2026.
 
 **How to read it.** A figure marked "self-reported" is the project's own claim; we did not verify it. The closing assessments of each layer summarize what the survey found; they are not claims about every project that exists.
 

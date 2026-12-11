@@ -9,7 +9,7 @@ body-classes: landscape-page
 toc-depth: 2
 ---
 
-The [five-layer landscape](survey.qmd) describes existing tools and the gaps between them, based on a survey dated 21 October 2026. This page asks how those components could work together. The options and recommendation below are proposals, separate from the survey's observations.
+The [five-layer landscape](survey.qmd) describes existing tools and the gaps between them, based on a survey dated 21 October 2026 and updated on 11 December 2026. This page asks how those components could work together. The options and recommendation below are proposals, separate from the survey's observations.
 
 ## A. One integrated platform
 
